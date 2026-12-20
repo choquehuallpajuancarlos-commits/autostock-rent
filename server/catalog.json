@@ -1,0 +1,7 @@
+[
+  {"brand":"Suzuki","model":"Alto","category":"Hatchback","price":18,"fuel":"Gasolina","transmission":"Manual"},
+  {"brand":"Kia","model":"Picanto","category":"Hatchback","price":20,"fuel":"Gasolina","transmission":"Manual"},
+  {"brand":"Hyundai","model":"Grand i10","category":"Hatchback","price":22,"fuel":"Gasolina","transmission":"Manual"},
+  {"brand":"Suzuki","model":"Swift","category":"Hatchback","price":25,"fuel":"Gasolina","transmission":"Automática"},
+  {"brand":"Toyota","model":"Yaris","category":"Sedán","price":28,"fuel":"Gasolina","transmission":"Automática"}
+]
