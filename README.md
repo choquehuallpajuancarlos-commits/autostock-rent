@@ -100,12 +100,12 @@ de vehículos y alquileres.
 
 ## 6. Instalación en MiniOS
 
-Descargar y descomprimir el proyecto dentro de la carpeta proyectos.
+Clonar el repositorio desde GitHub dentro de la carpeta proyectos.
 
 ```bash
 mkdir -p ~/proyectos
 cd ~/proyectos
-unzip ~/Downloads/AutoStock_Rent_Final.zip
+git clone https://github.com/choquehuallpajuancarlos-commits/autostock-rent.git
 cd autostock-rent
 ```
 
